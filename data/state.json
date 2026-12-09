@@ -29,15 +29,6 @@
       "at": "2026-09-14T16:55:15.878Z"
     },
     {
-      "hash": "55773ab46cb476cf20084b223a492b1162c5328cb989972d56d978123696996e",
-      "url": "https://flcannabisdeals.org/wp-content/uploads/2026/10/Specials-copy-1.jpg",
-      "alt": "",
-      "heading": "",
-      "messageId": "1556908368273084506",
-      "attachmentId": "1556908367904120872",
-      "at": "2026-10-06T05:58:01.183Z"
-    },
-    {
       "hash": "e030b5b9701040a47f77419016f076a10e9d94b5f4f9178c43323bd8149fb594",
       "url": "https://flcannabisdeals.org/wp-content/uploads/2026/10/Goldflower-price-drop.webp",
       "alt": "",
@@ -90,15 +81,6 @@
       "messageId": "1577940392748392478",
       "attachmentId": "1577940392542863431",
       "at": "2026-12-03T06:51:47.859Z"
-    },
-    {
-      "hash": "39a439f671ad34a52ae40a5dbe1d0eb2f664bf6856ca118dab345e789e220099",
-      "url": "https://flcannabisdeals.org/wp-content/uploads/2026/12/IMG_9825.jpg",
-      "alt": "",
-      "heading": "",
-      "messageId": "1578452962236436793",
-      "attachmentId": "1578452962156486801",
-      "at": "2026-12-04T16:48:33.320Z"
     },
     {
       "hash": "b5bed1085e7c51797346ac1758ca090e9db1c9f0914a98544a639447485dd1ce",
@@ -243,9 +225,27 @@
       "messageId": "1580066080813097060",
       "attachmentId": "1580066080590794812",
       "at": "2026-12-09T03:38:30.139Z"
+    },
+    {
+      "hash": "d6c84fb5182afd2c2929b453ca307297d564b6c8fdaf14f832ac9eeba9b857fe",
+      "url": "https://flcannabisdeals.org/wp-content/uploads/2026/12/unnamed-2026-12-09T123349.016.webp",
+      "alt": "",
+      "heading": "",
+      "messageId": "1580279555032088616",
+      "attachmentId": "1580279554734563368",
+      "at": "2026-12-09T17:46:47.095Z"
+    },
+    {
+      "hash": "11d2d2681fa61e80090f6bd46b5cba0a56464aadf29c5a210c58b828c959695b",
+      "url": "https://flcannabisdeals.org/wp-content/uploads/2026/12/unnamed-2026-12-09T105042.727.webp",
+      "alt": "",
+      "heading": "",
+      "messageId": "1580279558194724924",
+      "attachmentId": "1580279557976498226",
+      "at": "2026-12-09T17:46:47.095Z"
     }
   ],
-  "lastCheck": "2026-12-09T03:38:30.139Z",
+  "lastCheck": "2026-12-09T17:46:47.095Z",
   "etag": null,
   "lastModified": null
 }
