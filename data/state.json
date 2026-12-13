@@ -74,15 +74,6 @@
       "at": "2026-12-02T05:38:23.828Z"
     },
     {
-      "hash": "b5bed1085e7c51797346ac1758ca090e9db1c9f0914a98544a639447485dd1ce",
-      "url": "https://flcannabisdeals.org/wp-content/uploads/2026/12/image-95.webp",
-      "alt": "",
-      "heading": "",
-      "messageId": "1578719538122330112",
-      "attachmentId": "1578719537883390113",
-      "at": "2026-12-05T10:27:52.801Z"
-    },
-    {
       "hash": "246fc9753768f76913395a2c1e5c8e2929259ece143a4153086e99d575e4c249",
       "url": "https://flcannabisdeals.org/wp-content/uploads/2026/12/image-97.webp",
       "alt": "",
@@ -243,9 +234,27 @@
       "messageId": "1581239045067907102",
       "attachmentId": "1581239044874965052",
       "at": "2026-12-12T09:19:26.664Z"
+    },
+    {
+      "hash": "3140631131d50a19af111886a0cd69189eb94c1f81afe125fa6ec15aec38203b",
+      "url": "https://flcannabisdeals.org/wp-content/uploads/2026/12/92c3680e-ab1d-4cff-9006-0bba05baeb19.webp",
+      "alt": "",
+      "heading": "",
+      "messageId": "1581489853978255421",
+      "attachmentId": "1581489853772730559",
+      "at": "2026-12-13T01:56:05.087Z"
+    },
+    {
+      "hash": "a678dc5bc4d465d9ce7eb0e13cddeda2afab2bb2128e2558236e8ee1089e66c2",
+      "url": "https://flcannabisdeals.org/wp-content/uploads/2026/12/OG_MARKER_EIGHTHS_thumb.webp",
+      "alt": "",
+      "heading": "",
+      "messageId": "1581489856759070740",
+      "attachmentId": "1581489856499028059",
+      "at": "2026-12-13T01:56:05.087Z"
     }
   ],
-  "lastCheck": "2026-12-12T09:19:26.664Z",
+  "lastCheck": "2026-12-13T01:56:05.087Z",
   "etag": null,
   "lastModified": null
 }
